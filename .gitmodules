@@ -5,3 +5,9 @@
 [submodule "Bergm"]
 	path = Bergm
 	url = https://github.com/acaimo/bergm
+[submodule "Bergm.ws"]
+	path = Bergm.ws
+	url = https://github.com/acaimo/bergm.ws
+[submodule "Bstergm"]
+	path = Bstergm
+	url = https://github.com/acaimo/bstergm
